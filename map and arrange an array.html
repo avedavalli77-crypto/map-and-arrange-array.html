@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> Javascript Arrays Sort</title>
+
+<body>
+    <h2>Javascript Arrays Sort</h2>
+    <p>Click the button to sort the array in ascending order.
+    <p>
+        <button onclick="ascending()">Ascending Order</button>
+        <button onclick="descending()">Descending Order</button>
+    <p id="result"></p>
+
+    <script>
+        var points = [40, 100, 1, 5, 25, 10];
+        document.getElementById("result").innerHTML = "Original: " + points;
+
+        function ascending() {
+            points.sort(function (a, b) { return a - b });
+            document.getElementById("result").innerHTML = "Ascending: " + points;
+        }
+
+        function descending() {
+            points.sort(function (a, b) { return b - a });
+            document.getElementById("result").innerHTML = "Descending: " + points;
+        }
+    </script>
+</body>
+
+</html>
+<!DOCTYPE html>
+<html>
+
+<body>
+<p>Multiply every element in the array with 10:</p>
+    <p id="product_value"></p>
+    <script>
+    var numbers = [13, 42, 67, 57];
+    
+    function myFunction(num) {
+        return num * 10;
+    }
+    var newarray = numbers.map(myFunction);
+    document.getElementById("product_value").innerHTML =  newarray;
+</script>
+</body>
+</html>
